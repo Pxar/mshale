@@ -2,8 +2,8 @@
   mshale:
     build: .
     restart: unless-stopped
-    ports:
-      - "3000:3000"
+    expose:
+      - "3000"
     volumes:
       - mshale-data:/app/data
 volumes:
