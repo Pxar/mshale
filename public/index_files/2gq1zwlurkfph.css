@@ -1,0 +1,2 @@
+@keyframes ecto-center-flash{0%{opacity:0}12%{opacity:1}88%{opacity:1}to{opacity:0}}@keyframes ecto-center-flash-blur{0%{backdrop-filter:blur()}12%{backdrop-filter:blur(48px)}88%{backdrop-filter:blur(48px)}to{backdrop-filter:blur()}}.ecto-center-flash-icon{animation:2s ease-out forwards ecto-center-flash}.ecto-center-flash-circle{animation:2s ease-out forwards ecto-center-flash-blur}
+/*# sourceMappingURL=20gysjg3d8kz3.css.map*/
